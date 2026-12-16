@@ -104,6 +104,7 @@
 		<InheritedFromParentAgentType>true</InheritedFromParentAgentType>
 	</ScaleRuler>
 	<CurrentLevel>1797438314628</CurrentLevel>
+	<Events xmlns:al="http://anylogic.com"/>
 	<EmbeddedObjects xmlns:al="http://anylogic.com"/>
 	<Presentation>
 		<Level>

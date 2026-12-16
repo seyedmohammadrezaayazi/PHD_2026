@@ -104,6 +104,8 @@
 		<InheritedFromParentAgentType>true</InheritedFromParentAgentType>
 	</ScaleRuler>
 	<CurrentLevel>1797439364128</CurrentLevel>
+	<Variables xmlns:al="http://anylogic.com"/>
+	<Functions xmlns:al="http://anylogic.com"/>
 	<ContainerLinks>
 		<ContainerLink>
 			<Id>1797439367508</Id>
