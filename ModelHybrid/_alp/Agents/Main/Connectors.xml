@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Connectors>
 	<Connector>
-		<Id>1798563767618</Id>
-		<Name><![CDATA[connector]]></Name>
-		<X>660</X>
+		<Id>1798564626759</Id>
+		<Name><![CDATA[connector3]]></Name>
+		<X>480</X>
 		<Y>150</Y>
 		<Label>
 			<X>10</X>
@@ -15,7 +15,51 @@
 		<SourceEmbeddedObjectReference>
 			<PackageName>modelhybrid</PackageName>
 			<ClassName>Main</ClassName>
-			<ItemName>sink</ItemName>
+			<ItemName>exit</ItemName>
+		</SourceEmbeddedObjectReference>
+		<SourceConnectableItemReference>
+			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
+			<ClassName>Exit</ClassName>
+			<ItemName>in</ItemName>
+		</SourceConnectableItemReference>
+		<TargetEmbeddedObjectReference>
+			<PackageName>modelhybrid</PackageName>
+			<ClassName>Main</ClassName>
+			<ItemName>source</ItemName>
+		</TargetEmbeddedObjectReference>
+		<TargetConnectableItemReference>
+			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
+			<ClassName>Source</ClassName>
+			<ItemName>out</ItemName>
+		</TargetConnectableItemReference>
+		<Points>
+			<Point>
+				<X>0</X>
+				<Y>0</Y>
+			</Point>
+			<Point>
+				<X>-230</X>
+				<Y>0</Y>
+			</Point>
+		</Points>
+	</Connector>
+	<Connector>
+		<Id>1798565168644</Id>
+		<Name><![CDATA[connector7]]></Name>
+		<ExcludeFromBuild>true</ExcludeFromBuild>
+		<X>720</X>
+		<Y>830</Y>
+		<Label>
+			<X>10</X>
+			<Y>0</Y>
+		</Label>
+		<PublicFlag>false</PublicFlag>
+		<PresentationFlag>true</PresentationFlag>
+		<ShowLabel>false</ShowLabel>
+		<SourceEmbeddedObjectReference>
+			<PackageName>modelhybrid</PackageName>
+			<ClassName>Main</ClassName>
+			<ItemName>sink3</ItemName>
 		</SourceEmbeddedObjectReference>
 		<SourceConnectableItemReference>
 			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
@@ -25,7 +69,7 @@
 		<TargetEmbeddedObjectReference>
 			<PackageName>modelhybrid</PackageName>
 			<ClassName>Main</ClassName>
-			<ItemName>drW</ItemName>
+			<ItemName>drW1</ItemName>
 		</TargetEmbeddedObjectReference>
 		<TargetConnectableItemReference>
 			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
@@ -44,10 +88,11 @@
 		</Points>
 	</Connector>
 	<Connector>
-		<Id>1798564272521</Id>
-		<Name><![CDATA[connector2]]></Name>
-		<X>660</X>
-		<Y>280</Y>
+		<Id>1798565168646</Id>
+		<Name><![CDATA[connector8]]></Name>
+		<ExcludeFromBuild>true</ExcludeFromBuild>
+		<X>720</X>
+		<Y>960</Y>
 		<Label>
 			<X>10</X>
 			<Y>0</Y>
@@ -58,7 +103,7 @@
 		<SourceEmbeddedObjectReference>
 			<PackageName>modelhybrid</PackageName>
 			<ClassName>Main</ClassName>
-			<ItemName>sink1</ItemName>
+			<ItemName>sink4</ItemName>
 		</SourceEmbeddedObjectReference>
 		<SourceConnectableItemReference>
 			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
@@ -68,7 +113,7 @@
 		<TargetEmbeddedObjectReference>
 			<PackageName>modelhybrid</PackageName>
 			<ClassName>Main</ClassName>
-			<ItemName>drM</ItemName>
+			<ItemName>drM1</ItemName>
 		</TargetEmbeddedObjectReference>
 		<TargetConnectableItemReference>
 			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
@@ -87,10 +132,11 @@
 		</Points>
 	</Connector>
 	<Connector>
-		<Id>1798564305743</Id>
-		<Name><![CDATA[connector1]]></Name>
-		<X>0</X>
-		<Y>0</Y>
+		<Id>1798565168648</Id>
+		<Name><![CDATA[connector9]]></Name>
+		<ExcludeFromBuild>true</ExcludeFromBuild>
+		<X>730</X>
+		<Y>1090</Y>
 		<Label>
 			<X>10</X>
 			<Y>0</Y>
@@ -101,7 +147,51 @@
 		<SourceEmbeddedObjectReference>
 			<PackageName>modelhybrid</PackageName>
 			<ClassName>Main</ClassName>
-			<ItemName>drW</ItemName>
+			<ItemName>sink5</ItemName>
+		</SourceEmbeddedObjectReference>
+		<SourceConnectableItemReference>
+			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
+			<ClassName>Sink</ClassName>
+			<ItemName>in</ItemName>
+		</SourceConnectableItemReference>
+		<TargetEmbeddedObjectReference>
+			<PackageName>modelhybrid</PackageName>
+			<ClassName>Main</ClassName>
+			<ItemName>drQ1</ItemName>
+		</TargetEmbeddedObjectReference>
+		<TargetConnectableItemReference>
+			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
+			<ClassName>Service</ClassName>
+			<ItemName>out</ItemName>
+		</TargetConnectableItemReference>
+		<Points>
+			<Point>
+				<X>0</X>
+				<Y>0</Y>
+			</Point>
+			<Point>
+				<X>-190</X>
+				<Y>0</Y>
+			</Point>
+		</Points>
+	</Connector>
+	<Connector>
+		<Id>1798565168650</Id>
+		<Name><![CDATA[connector10]]></Name>
+		<ExcludeFromBuild>true</ExcludeFromBuild>
+		<X>60</X>
+		<Y>680</Y>
+		<Label>
+			<X>10</X>
+			<Y>0</Y>
+		</Label>
+		<PublicFlag>false</PublicFlag>
+		<PresentationFlag>true</PresentationFlag>
+		<ShowLabel>false</ShowLabel>
+		<SourceEmbeddedObjectReference>
+			<PackageName>modelhybrid</PackageName>
+			<ClassName>Main</ClassName>
+			<ItemName>drW1</ItemName>
 		</SourceEmbeddedObjectReference>
 		<SourceConnectableItemReference>
 			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
@@ -111,12 +201,12 @@
 		<TargetEmbeddedObjectReference>
 			<PackageName>modelhybrid</PackageName>
 			<ClassName>Main</ClassName>
-			<ItemName>selectOutput</ItemName>
+			<ItemName>selectOutput6</ItemName>
 		</TargetEmbeddedObjectReference>
 		<TargetConnectableItemReference>
 			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
-			<ClassName>SelectOutput</ClassName>
-			<ItemName>outT</ItemName>
+			<ClassName>SelectOutput5</ClassName>
+			<ItemName>out1</ItemName>
 		</TargetConnectableItemReference>
 		<Points>
 			<Point>
@@ -130,10 +220,11 @@
 		</Points>
 	</Connector>
 	<Connector>
-		<Id>1798564305745</Id>
-		<Name><![CDATA[connector3]]></Name>
-		<X>0</X>
-		<Y>0</Y>
+		<Id>1798565168652</Id>
+		<Name><![CDATA[connector11]]></Name>
+		<ExcludeFromBuild>true</ExcludeFromBuild>
+		<X>60</X>
+		<Y>680</Y>
 		<Label>
 			<X>10</X>
 			<Y>0</Y>
@@ -144,17 +235,17 @@
 		<SourceEmbeddedObjectReference>
 			<PackageName>modelhybrid</PackageName>
 			<ClassName>Main</ClassName>
-			<ItemName>selectOutput</ItemName>
+			<ItemName>selectOutput6</ItemName>
 		</SourceEmbeddedObjectReference>
 		<SourceConnectableItemReference>
 			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
-			<ClassName>SelectOutput</ClassName>
+			<ClassName>SelectOutput5</ClassName>
 			<ItemName>in</ItemName>
 		</SourceConnectableItemReference>
 		<TargetEmbeddedObjectReference>
 			<PackageName>modelhybrid</PackageName>
 			<ClassName>Main</ClassName>
-			<ItemName>source</ItemName>
+			<ItemName>source1</ItemName>
 		</TargetEmbeddedObjectReference>
 		<TargetConnectableItemReference>
 			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
@@ -173,10 +264,11 @@
 		</Points>
 	</Connector>
 	<Connector>
-		<Id>1798564462002</Id>
-		<Name><![CDATA[connector5]]></Name>
-		<X>670</X>
-		<Y>410</Y>
+		<Id>1798565168654</Id>
+		<Name><![CDATA[connector12]]></Name>
+		<ExcludeFromBuild>true</ExcludeFromBuild>
+		<X>340</X>
+		<Y>850</Y>
 		<Label>
 			<X>10</X>
 			<Y>0</Y>
@@ -187,150 +279,17 @@
 		<SourceEmbeddedObjectReference>
 			<PackageName>modelhybrid</PackageName>
 			<ClassName>Main</ClassName>
-			<ItemName>sink2</ItemName>
+			<ItemName>selectOutput6</ItemName>
 		</SourceEmbeddedObjectReference>
 		<SourceConnectableItemReference>
 			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
-			<ClassName>Sink</ClassName>
-			<ItemName>in</ItemName>
+			<ClassName>SelectOutput5</ClassName>
+			<ItemName>out2</ItemName>
 		</SourceConnectableItemReference>
 		<TargetEmbeddedObjectReference>
 			<PackageName>modelhybrid</PackageName>
 			<ClassName>Main</ClassName>
-			<ItemName>drQ</ItemName>
-		</TargetEmbeddedObjectReference>
-		<TargetConnectableItemReference>
-			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
-			<ClassName>Service</ClassName>
-			<ItemName>out</ItemName>
-		</TargetConnectableItemReference>
-		<Points>
-			<Point>
-				<X>0</X>
-				<Y>0</Y>
-			</Point>
-			<Point>
-				<X>-190</X>
-				<Y>0</Y>
-			</Point>
-		</Points>
-	</Connector>
-	<Connector>
-		<Id>1798564494028</Id>
-		<Name><![CDATA[connector4]]></Name>
-		<X>0</X>
-		<Y>0</Y>
-		<Label>
-			<X>10</X>
-			<Y>0</Y>
-		</Label>
-		<PublicFlag>false</PublicFlag>
-		<PresentationFlag>true</PresentationFlag>
-		<ShowLabel>false</ShowLabel>
-		<SourceEmbeddedObjectReference>
-			<PackageName>modelhybrid</PackageName>
-			<ClassName>Main</ClassName>
-			<ItemName>selectOutput</ItemName>
-		</SourceEmbeddedObjectReference>
-		<SourceConnectableItemReference>
-			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
-			<ClassName>SelectOutput</ClassName>
-			<ItemName>outF</ItemName>
-		</SourceConnectableItemReference>
-		<TargetEmbeddedObjectReference>
-			<PackageName>modelhybrid</PackageName>
-			<ClassName>Main</ClassName>
-			<ItemName>selectOutput1</ItemName>
-		</TargetEmbeddedObjectReference>
-		<TargetConnectableItemReference>
-			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
-			<ClassName>SelectOutput</ClassName>
-			<ItemName>in</ItemName>
-		</TargetConnectableItemReference>
-		<Points>
-			<Point>
-				<X>270</X>
-				<Y>160</Y>
-			</Point>
-			<Point>
-				<X>270</X>
-				<Y>280</Y>
-			</Point>
-			<Point>
-				<X>310</X>
-				<Y>280</Y>
-			</Point>
-		</Points>
-	</Connector>
-	<Connector>
-		<Id>1798564494030</Id>
-		<Name><![CDATA[connector6]]></Name>
-		<X>0</X>
-		<Y>0</Y>
-		<Label>
-			<X>10</X>
-			<Y>0</Y>
-		</Label>
-		<PublicFlag>false</PublicFlag>
-		<PresentationFlag>true</PresentationFlag>
-		<ShowLabel>false</ShowLabel>
-		<SourceEmbeddedObjectReference>
-			<PackageName>modelhybrid</PackageName>
-			<ClassName>Main</ClassName>
-			<ItemName>selectOutput1</ItemName>
-		</SourceEmbeddedObjectReference>
-		<SourceConnectableItemReference>
-			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
-			<ClassName>SelectOutput</ClassName>
-			<ItemName>outT</ItemName>
-		</SourceConnectableItemReference>
-		<TargetEmbeddedObjectReference>
-			<PackageName>modelhybrid</PackageName>
-			<ClassName>Main</ClassName>
-			<ItemName>drM</ItemName>
-		</TargetEmbeddedObjectReference>
-		<TargetConnectableItemReference>
-			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
-			<ClassName>Service</ClassName>
-			<ItemName>in</ItemName>
-		</TargetConnectableItemReference>
-		<Points>
-			<Point>
-				<X>330</X>
-				<Y>280</Y>
-			</Point>
-			<Point>
-				<X>430</X>
-				<Y>280</Y>
-			</Point>
-		</Points>
-	</Connector>
-	<Connector>
-		<Id>1798564498235</Id>
-		<Name><![CDATA[connector7]]></Name>
-		<X>320</X>
-		<Y>290</Y>
-		<Label>
-			<X>10</X>
-			<Y>0</Y>
-		</Label>
-		<PublicFlag>false</PublicFlag>
-		<PresentationFlag>true</PresentationFlag>
-		<ShowLabel>false</ShowLabel>
-		<SourceEmbeddedObjectReference>
-			<PackageName>modelhybrid</PackageName>
-			<ClassName>Main</ClassName>
-			<ItemName>selectOutput1</ItemName>
-		</SourceEmbeddedObjectReference>
-		<SourceConnectableItemReference>
-			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
-			<ClassName>SelectOutput</ClassName>
-			<ItemName>outF</ItemName>
-		</SourceConnectableItemReference>
-		<TargetEmbeddedObjectReference>
-			<PackageName>modelhybrid</PackageName>
-			<ClassName>Main</ClassName>
-			<ItemName>drQ</ItemName>
+			<ItemName>drM1</ItemName>
 		</TargetEmbeddedObjectReference>
 		<TargetConnectableItemReference>
 			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
@@ -343,12 +302,72 @@
 				<Y>0</Y>
 			</Point>
 			<Point>
-				<X>0</X>
-				<Y>120</Y>
+				<X>70</X>
+				<Y>0</Y>
 			</Point>
 			<Point>
-				<X>120</X>
-				<Y>120</Y>
+				<X>70</X>
+				<Y>100</Y>
+			</Point>
+			<Point>
+				<X>70</X>
+				<Y>110</Y>
+			</Point>
+			<Point>
+				<X>150</X>
+				<Y>110</Y>
+			</Point>
+		</Points>
+	</Connector>
+	<Connector>
+		<Id>1798565168656</Id>
+		<Name><![CDATA[connector13]]></Name>
+		<ExcludeFromBuild>true</ExcludeFromBuild>
+		<X>340</X>
+		<Y>910</Y>
+		<Label>
+			<X>10</X>
+			<Y>0</Y>
+		</Label>
+		<PublicFlag>false</PublicFlag>
+		<PresentationFlag>true</PresentationFlag>
+		<ShowLabel>false</ShowLabel>
+		<SourceEmbeddedObjectReference>
+			<PackageName>modelhybrid</PackageName>
+			<ClassName>Main</ClassName>
+			<ItemName>selectOutput6</ItemName>
+		</SourceEmbeddedObjectReference>
+		<SourceConnectableItemReference>
+			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
+			<ClassName>SelectOutput5</ClassName>
+			<ItemName>out5</ItemName>
+		</SourceConnectableItemReference>
+		<TargetEmbeddedObjectReference>
+			<PackageName>modelhybrid</PackageName>
+			<ClassName>Main</ClassName>
+			<ItemName>drQ1</ItemName>
+		</TargetEmbeddedObjectReference>
+		<TargetConnectableItemReference>
+			<PackageName>com.anylogic.libraries.processmodeling</PackageName>
+			<ClassName>Service</ClassName>
+			<ItemName>in</ItemName>
+		</TargetConnectableItemReference>
+		<Points>
+			<Point>
+				<X>0</X>
+				<Y>0</Y>
+			</Point>
+			<Point>
+				<X>30</X>
+				<Y>0</Y>
+			</Point>
+			<Point>
+				<X>30</X>
+				<Y>180</Y>
+			</Point>
+			<Point>
+				<X>160</X>
+				<Y>180</Y>
 			</Point>
 		</Points>
 	</Connector>
